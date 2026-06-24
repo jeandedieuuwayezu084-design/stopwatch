@@ -1,4 +1,4 @@
-import Watch from "./components/watch"
+import Watch from './components/Watch.jsx'
 
 function App() {
   

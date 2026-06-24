@@ -18,7 +18,7 @@ function Watch(){
         <h1>stopwatch:{time}</h1>
         <button className="bg-green-400" onClick={()=>setrunning(true)}> start </button>
         <button className="bg-red-500" onClick={()=>setrunning(false)}>stop</button>
-<button className="bg-blue-500" onClick={()=>{setrunning(false);
+<button className="bg-green-500" onClick={()=>{setrunning(false);
     settime(0);}
 }>reset</button>
 </div>
